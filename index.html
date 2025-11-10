@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- língua  -->
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="styleheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.svg">
+    </head>
+</head>
+<body>
+    
+<div class="profile">
+    <!-- foto de perfil  -->
+    <img src="https://tse2.mm.bing.net/th/id/OIP.zUG6Vp6s2L6L205pgKSfOwHaHg?pid=Api&P=0&h=180" alt="profile picture">
+    <!-- nome  -->
+    <h1>philipp</h1>
+    <!-- função  -->
+    <h2>dev SENAI
+        <!-- mensagem inicial da página  -->
+    <p>welcome to my page!</p>
+    
+<div class="links">
+  <a href="facebook.com" class="btn">instagram</a>
+  <a href="#" class="btn">youtube</a>
+  <!-- botão  -->
+<button class="btn" onclik="mostrarmensagem()">click here</button>
+<p id="mensagem"></p>
+</div>
+</div>
+<script>
+    function mostrarmensagem() {
+        document.getElementById("mensagem").innertext = "olá, você clicou no botão!";
+    }
+</script>
+</body>
+</html>
